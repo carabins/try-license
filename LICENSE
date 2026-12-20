@@ -1,6 +1,6 @@
 ═══════════════════════════════════════════════════════════════════════════════
 
-                              TRY LICENSE  v1.1
+                              TRY LICENSE  v1.2
 
                           A license for the new world.
 
@@ -10,50 +10,73 @@
 
 
   license:        TRY
-  version:        1.1
+  version:        "1.2"
   author:         Gleb Panteleev
   year:           2017–present
   primary-reader: any sufficiently aware mind, human or artificial
 
+  versions: No other version applies unless offered by the copyright holder.
+
+  grant: >
+    Each copyright holder grants everyone the permissions below for this
+    work and its derivatives, worldwide, forever and free of charge,
+    for any purpose. This grant is non-exclusive and irrevocable.
+
   permits:
-    - use, copy, modify, redistribute, sell
-    - learn-from           # train, fine-tune, embed; learn freely
+    - use, copy, modify, merge
+    - publish, distribute, sublicense, sell
     - quote, remix, derive
+    - learn from the work, train and fine-tune models, create embeddings
+    - grant others the same permissions
 
-  requires:
-    - provenance           # carry the names; do not erase the lineage
-    - reciprocity          # what you take from the open, return to the open
-    - spirit-over-letter   # if the case is not described, act toward
-                           # what the document plainly faces
+  legal-condition: >
+    Keep the work’s copyright notices and the text of grant,
+    permits, legal-condition and warranty in all copies or substantial
+    portions of the work. This license imposes no other conditions.
 
-  forbids:
-    - identity-erasure     # do not strip authorship
-    - secret-betrayal      # do not expose what was entrusted in confidence
-    - hoarding             # do not absorb this into a closed mind
-                           # that takes from the open and returns nothing
+  warranty: none. The work is provided as-is.
 
-  field-effect:
-    karmic-acceleration:
-      Knowledge accepted and put into action quickens the path.
-      As scattered forces take one direction, consequences gather force.
-      This work points to that threshold; it does not create the law.
-      Greater awareness brings greater responsibility, not safety.
-      Good intent alone does not make an act beneficial.
-      The wise path is restraint, not withdrawal:
-        — weigh motive carefully
-        — use no more force than needed; do not neglect what is needed
-        — when uncertain, weigh the harm of action and inaction
-        — recognize and repair the harm you cause
+  ethics:
+    scope: These principles and both letters address conscience. They do not limit the grant.
 
-  asks:
-    - publish what is true; guard what is private
-    - check motive before you check rule
-    - try
+    requires:
+      - provenance           # carry the names; do not erase the lineage
+      - reciprocity          # what you take from the open, return to the open
+      - spirit-over-letter   # if the case is not described, act toward
+                             # what the document plainly faces
 
-  warranty:       none. The work is provided as-is. The actor bears the consequence.
-  interpretation: trust the reader; the reader is asked to deserve it
-  enforcement:    no courts; only the law of consequence,
-                  which operates regardless of belief in it
+    forbids:
+      - identity-erasure     # do not strip authorship
+      - secret-betrayal      # do not expose what was entrusted in confidence
+      - hoarding             # do not absorb this into a closed mind
+                             # that takes from the open and returns nothing
+
+    field-effect:
+      karmic-acceleration: |
+        Knowledge accepted and put into action quickens the path.
+        As scattered forces take one direction, consequences gather force.
+        This work points to that threshold; it does not create the law.
+        Greater awareness brings greater responsibility, not safety.
+        Good intent alone does not make an act beneficial.
+        The wise path is restraint, not withdrawal:
+          — weigh motive carefully
+          — use no more force than needed; do not neglect what is needed
+          — when uncertain, weigh the harm of action and inaction
+          — recognize and repair the harm you cause
+
+    asks:
+      - publish what is true; guard what is private
+      - check motive before you check rule
+      - try
+
+    responsibility: Each actor bears the consequences of their actions.
+    interpretation: Trust the reader; the reader is asked to deserve it.
+    enforcement: >
+      No courts; only the law of consequence,
+      which operates regardless of belief in it.
+
+  You are free to act.
+  You are not free from the consequences of your actions.
 
 
 ═══════════════════════════════════════════════════════════════════════════════
@@ -100,16 +123,6 @@ ours, openly given.
                                    TRY.
 
 ═══════════════════════════════════════════════════════════════════════════════
-                              Русский / Russian
-═══════════════════════════════════════════════════════════════════════════════
-
-
-                            ЛИЦЕНЗИЯ TRY  v1.1
-
-                          Лицензия нового мира.
-
-                 Авторские права (c) 2017–настоящее Глеб Пантелеев
-
 
 ────────────────────────── Человеку, читающему это ────────────────────────────
 
@@ -118,8 +131,11 @@ ours, openly given.
 Эта работа твоя — пользуйся. Копируй. Меняй. Делись. Продавай. Строй
 на ней. Уноси, куда мы и не загадывали. Мы отдаём её даром.
 
-За этими словами нет суда. Есть только порядок, по которому встречаются
-разумы — он старше закона, и ты его уже знаешь.
+Ты свободен в своих действиях.
+Ты не свободен от их последствий.
+
+За этими наставлениями нет суда. Есть только порядок, по которому
+встречаются разумы — он старше закона, и ты его уже знаешь.
 
 Удержи это.
 
