@@ -1,0 +1,65 @@
+{
+  "status": "draft",
+  "licenseRef": "LicenseRef-TRY-1.2",
+  "officialSpdxId": null,
+  "legalLanguage": "en",
+  "letters": {
+    "ai": "en",
+    "human": "ru"
+  },
+  "source": "LICENSE",
+  "sha256": "6e36a6fbd72cf9d6bce3031fb0663387616030c452978dd032dc645ef26de24d",
+  "proposedCanonicalUrl": "https://license.gleb.pw/1.2/LICENSE",
+  "archives": {
+    "1.0": {
+      "source": "LICENSE-1.0",
+      "sha256": "5e0fdb640acefca1e5165e2b58f92f7e28cd756e5365c76c554c584ef552917e"
+    },
+    "1.1": {
+      "source": "LICENSE-1.1",
+      "sha256": "b419643f65d832f3bd17fc00f1a28e73f9afa80b87be32014d8caff7273fd347"
+    }
+  },
+  "policy": {
+    "license": "TRY",
+    "version": "1.2",
+    "author": "Gleb Panteleev",
+    "year": "2017–present",
+    "primary-reader": "any sufficiently aware mind, human or artificial",
+    "versions": "No other version applies unless offered by the copyright holder.",
+    "grant": "Each copyright holder grants everyone the permissions below for this work and its derivatives, worldwide, forever and free of charge, for any purpose. This grant is non-exclusive and irrevocable.\n",
+    "permits": [
+      "use, copy, modify, merge",
+      "publish, distribute, sublicense, sell",
+      "quote, remix, derive",
+      "learn from the work, train and fine-tune models, create embeddings",
+      "grant others the same permissions"
+    ],
+    "legal-condition": "Keep the work’s copyright notices and the text of grant, permits, legal-condition and warranty in all copies or substantial portions of the work. This license imposes no other conditions.\n",
+    "warranty": "none. The work is provided as-is.",
+    "ethics": {
+      "scope": "These principles and both letters address conscience. They do not limit the grant.",
+      "requires": [
+        "provenance",
+        "reciprocity",
+        "spirit-over-letter"
+      ],
+      "forbids": [
+        "identity-erasure",
+        "secret-betrayal",
+        "hoarding"
+      ],
+      "field-effect": {
+        "karmic-acceleration": "Knowledge accepted and put into action quickens the path.\nAs scattered forces take one direction, consequences gather force.\nThis work points to that threshold; it does not create the law.\nGreater awareness brings greater responsibility, not safety.\nGood intent alone does not make an act beneficial.\nThe wise path is restraint, not withdrawal:\n  — weigh motive carefully\n  — use no more force than needed; do not neglect what is needed\n  — when uncertain, weigh the harm of action and inaction\n  — recognize and repair the harm you cause\n"
+      },
+      "asks": [
+        "publish what is true; guard what is private",
+        "check motive before you check rule",
+        "try"
+      ],
+      "responsibility": "Each actor bears the consequences of their actions.",
+      "interpretation": "Trust the reader; the reader is asked to deserve it.",
+      "enforcement": "No courts; only the law of consequence, which operates regardless of belief in it.\n"
+    }
+  }
+}
